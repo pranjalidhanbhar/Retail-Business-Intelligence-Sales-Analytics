@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,unit_cost,product_status
+P001,Laptop,Electronics,51594.02,51902.12,Active
+P002,Smartphone,Electronics,13889.48,14497.03,Discontinued
+P003,Headphones,Electronics,3823.34,2126.24,Active
+P004,Monitor,Electronics,20565.03,9621.69,Active
+P005,Printer,Electronics,11418.54,6975.1,Active
+P006,Keyboard,Electronics,2675.66,913.42,Discontinued
+P007,Office Chair,Furniture,7209.38,8551.05,Active
+P008,Study Desk,Furniture,6056.13,8207.22,Active
+P009,Bookshelf,Furniture,10296.59,6140.17,Active
+P010,Storage Cabinet,Furniture,7877.62,7245.35,Discontinued
+P011,Mixer Grinder,Home & Kitchen,6239.7,3482.63,Active
+P012,Cookware Set,Home & Kitchen,5204.16,1475.44,Discontinued
+P013,Water Bottle,Home & Kitchen,803.88,495.48,Discontinued
+P014,Bedsheet,Home & Kitchen,2383.79,2115.23,Active
+P015,Table Lamp,Home & Kitchen,1719.28,541.99,Discontinued
+P016,T-Shirt,Clothing,815.42,663.91,Active
+P017,Jeans,Clothing,2309.74,1244.91,Active
+P018,Jacket,Clothing,4096.13,929.64,Discontinued
+P019,Sneakers,Clothing,1579.61,1981.32,Active
+P020,Kurta,Clothing,1952.98,928.04,Active

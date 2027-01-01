@@ -1,0 +1,9 @@
+store_id,store_name,city,state,region
+ST01,Pune Central,Pune,Maharashtra,West
+ST02,Mumbai South,Mumbai,Maharashtra,West
+ST03,Ahmedabad City,Ahmedabad,Gujarat,West
+ST04,Bengaluru Tech Park,Bengaluru,Karnataka,South
+ST05,Chennai Marina,Chennai,Tamil Nadu,South
+ST06,Delhi North,Delhi,Delhi,North
+ST07,Jaipur Pink City,Jaipur,Rajasthan,North
+ST08,Kolkata East,Kolkata,West Bengal,East
